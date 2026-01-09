@@ -1,0 +1,7 @@
+{
+  "name": "LinguaHelp",
+  "description": "Profesionální nástroj pro transkripci a překlad historických textů (Kurent, Latina) s možností kontextového učení.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
